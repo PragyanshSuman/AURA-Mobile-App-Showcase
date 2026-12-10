@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aura — the reading engine that never spoils the book</title>
+  <meta name="description" content="Aura is a native Android reading app for phones and tablets: paper-real pages, a spoiler-safe Story Companion that uses no AI model, an offline dictionary, a 3D reading room with an owl librarian, encrypted sync and study groups.">
+  <meta name="theme-color" content="#0d0a08">
+  <meta property="og:title" content="Aura — the reading engine">
+  <meta property="og:description" content="Understands the book you're in, and never spoils it. Private by design.">
+  <meta property="og:image" content="assets/img/screens/discover.webp">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant_semibold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ambience" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Aura home">
+      <svg viewBox="0 0 108 108" aria-hidden="true"><circle cx="54" cy="54" r="32" fill="none" stroke="#f3e2b8" stroke-opacity=".5" stroke-width="2.5"/><path fill="#faf7f0" d="M30 40Q42 34 52.5 40L52.5 72Q42 66.5 30 72Z"/><path fill="#f3e2b8" d="M55.5 40Q66 34 78 40L78 72Q66 66.5 55.5 72Z"/><path fill="none" stroke="#22324a" stroke-width="1.4" d="M35 47Q42 44 48 47M35 53Q42 50 48 53M35 59Q42 56 48 59M60 47Q66 44 73 47M60 53Q66 50 73 53"/></svg>
+      Aura
+    </a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="#library">Library</a>
+      <a href="#reading">Reading</a>
+      <a href="#companion-sec">Companion</a>
+      <a href="#dictionary">Dictionary</a>
+      <a href="#room">Reading room</a>
+      <a href="#groups">Groups &amp; sync</a>
+      <a href="#privacy">Privacy</a>
+      <a href="features.html">All features</a>
+      <a class="btn btn-gold btn-sm" href="#get">Get Aura</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================== HERO ============================== -->
+<section class="hero" id="top">
+  <div class="wrap split">
+    <div>
+      <span class="pill reveal"><b>ANDROID</b> Phones &amp; tablets · Kotlin + Jetpack Compose</span>
+      <h1 class="reveal d1">The reading engine that <em>understands</em> your book.</h1>
+      <p class="lede reveal d2">Aura sets pages the way a printer would, turns them like paper, and keeps a Story Companion beside you that answers from the pages you've already read, quoting each one. It never uses an AI model, and it never spoils what comes next.</p>
+      <div class="hero-ctas reveal d3">
+        <a class="btn btn-gold" href="#get">Get Aura for Android</a>
+        <a class="btn btn-ghost" href="#tour">Take the tour <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="trust reveal d4">
+        <span>No AI model, no API key</span><span>No ads, trackers or analytics</span><span>Works offline</span><span>Export or delete everything</span>
+      </div>
+    </div>
+    <div class="hero-visual reveal d2">
+      <div class="glow"></div>
+      <div class="device tablet"><div class="screen"><img src="assets/img/screens/discover.webp" alt="Aura on a tablet: the dark, lamplit Discover screen with a curated shelf of classics in generated cloth-and-gilt covers" width="1600" height="930"></div></div>
+      <div class="device mini"><div class="screen"><img src="assets/img/screens/reader-sepia.webp" alt="A two-page spread in Aura's Sepia theme" width="1600" height="1000" loading="lazy"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap">
+    <div class="stats reveal">
+      <div class="stat"><div class="n">0</div><div class="l">AI models or cloud calls in the companion</div></div>
+      <div class="stat"><div class="n">6</div><div class="l">reading themes, all WCAG AA</div></div>
+      <div class="stat"><div class="n" id="classics-count">39</div><div class="l">curated public-domain classics</div></div>
+      <div class="stat"><div class="n">2</div><div class="l">bundled dictionaries (WordNet + Webster's 1913)</div></div>
+      <div class="stat"><div class="n">7</div><div class="l">book &amp; document formats</div></div>
+      <div class="stat"><div class="n">3D</div><div class="l">reading room with an owl librarian</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="tight" id="tour">
+  <div class="wrap">
+    <blockquote class="quote reveal" data-quote>“We read to know we are not alone.”<cite>— William Nicholson</cite></blockquote>
+    <p class="faint reveal" style="text-align:center;font-size:13px;margin-top:14px">Today's quote, chosen the way Aura's home screen chooses it: one for each day of the year.</p>
+  </div>
+</section>
+
+<!-- ============================== LIBRARY / HOME ============================== -->
+<section id="library">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span class="tag">The library</span></div>
+      <h2>A library at night: <em>walnut, lamplight, old gold.</em></h2>
+      <p class="lede">Home greets you for the hour and opens with a quote of the day. Below are your place in the current book, the week's reading, a highlight brought back from your notes, and a curated shelf of free classics. Type is Cormorant Garamond and Inter, both bundled under the SIL Open Font License.</p>
+    </div>
+
+    <div role="tablist" class="tabs reveal" data-tabs aria-label="Library screens">
+      <button role="tab" aria-selected="true" aria-controls="tab-home" id="t-home">Home</button>
+      <button role="tab" aria-selected="false" aria-controls="tab-discover" id="t-discover">Discover</button>
+    </div>
+    <div class="split" style="align-items:start">
+      <div class="reveal">
+        <div id="tab-home" class="tabpanel" role="tabpanel" aria-labelledby="t-home"><figure data-zoom><div class="shot"><img src="assets/img/screens/home-empty.webp" alt="Home on first launch: A little time for yourself, a quote of the day, Your shelves are waiting with an Add a book button, reading stats, Your Library and the Public-domain Library" loading="lazy" width="1600" height="930"></div><figcaption>Home on a tablet, on first launch: the side rail, a greeting and quote of the day, “Your shelves are waiting”, the week's stats, your library with filters and the Add Book tile, and the public-domain shelf below. Once you're reading, Continue Reading takes the top card.</figcaption></figure></div>
+        <div id="tab-discover" class="tabpanel" role="tabpanel" aria-labelledby="t-discover" hidden><figure data-zoom><div class="shot"><img src="assets/img/screens/discover.webp" alt="Discover: a curated shelf of classics with generated cloth-and-gilt covers and genre chips" loading="lazy" width="1600" height="930"></div><figcaption>Discover: Project Gutenberg search above a curated shelf with genre filters. Every book that has no cover of its own gets a generated binding.</figcaption></figure></div>
+      </div>
+      <div class="grid reveal d1" style="gap:14px">
+        <div class="card"><div class="ico">⌂</div><h4><span data-greeting>Good evening</span>, reader</h4><p>Home greets you for the time of day, with a quote of the day. One search bar covers your books, authors, shelves and genres.</p></div>
+        <div class="card"><div class="ico">❦</div><h4>Continue Reading</h4><p>Your current book, how far through it you are and which part you're in, one tap from the page. Its menu opens shelves, exports and more.</p></div>
+        <div class="card"><div class="ico">✦</div><h4>Your reading, honestly counted</h4><p>Time read this week, books in the library, books in progress, and your daily streak.</p></div>
+        <div class="card"><div class="ico">❝</div><h4>Highlights come back</h4><p>Spaced resurfacing brings back a passage you marked, so your notes don't sit forgotten.</p></div>
+      </div>
+    </div>
+
+    <div class="grid g3" style="margin-top:28px">
+      <div class="card reveal"><h4>Library, Discover, Shelves</h4><p>A full grid with search and sorting (Recent, Title, Author &amp; series, Progress). Chips filter by Reading, Unread, Finished and your own shelves. Shelves appear as fanned stacks that you can rename or take down.</p></div>
+      <div class="card reveal d1"><h4>Phones and tablets</h4><p>Tablets get a side rail and phones a bottom bar, each with Home, Library, Discover, Shelves, the reading room and Settings. Layouts reflow for every width.</p></div>
+      <div class="card reveal d2"><h4>On your other devices</h4><p>Books you're reading on another device appear as ghost tiles showing how far you've got. Your notes and place are synced and waiting for you.</p></div>
+    </div>
+    <div class="card reveal" style="margin-top:18px"><h4>A backdrop from your own room</h4><p>The first time you stand in the reading room's doorway with the lamps lit, Aura saves that view and uses it as the home screen's backdrop. Until then, a painted study stands in.</p></div>
+
+    <div style="margin-top:70px" class="reveal">
+      <div class="eyebrow"><span class="tag">Covers for every book</span></div>
+      <div class="split" style="gap:40px">
+        <div>
+          <h3>Cloth over boards, lettered in gilt.</h3>
+          <p class="muted">A book without a cover gets a binding drawn for it in one of three period styles: a framed Victorian, a paper label between gilt bands, or an art-nouveau arch. Each book keeps the same style and colour every time it appears.</p>
+          <p class="muted" style="font-size:14px">The covers on the right are the website's own sketch of the idea. The screenshot under Discover shows the real ones.</p>
+        </div>
+        <div class="covers" style="justify-content:center">
+          <i data-cover="Middlemarch" data-author="George Eliot"></i>
+          <i data-cover="Little Women" data-author="Louisa May Alcott"></i>
+          <i data-cover="The Odyssey" data-author="Homer"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap">
+    <div class="sec-head center reveal" style="margin-bottom:10px">
+      <div class="eyebrow"><span class="tag">The public-domain shelf</span></div>
+      <h3>Something beautiful to read before you import anything.</h3>
+      <p class="lede">Thirty-nine curated classics, each tagged with genres, plus search across all of Project Gutenberg through Gutendex. A free classic downloads in one tap.</p>
+    </div>
+  </div>
+  <div class="marquee" aria-label="The curated classics"><div class="marquee-track" id="classics-track"></div></div>
+</section>
+
+<hr class="divider">
+
+<!-- ============================== READING ============================== -->
+<section id="reading">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span class="tag">The page</span></div>
+      <h2>Set like a printed book. <em>Turned like paper.</em></h2>
+      <p class="lede">Aura lays out every page itself, with Android's StaticLayout: high-quality line breaking, hyphenation for each language, and HarfBuzz/Minikin shaping for every script. Pagination keeps widows and orphans off the page, holds headings with their text, and sinks chapter openings. A spread shows one page or two, whichever fits.</p>
+    </div>
+
+    <figure class="reveal" data-zoom><div class="shot"><img src="assets/img/screens/reader-paper.webp" alt="A justified, hyphenated two-page spread from Moby Dick on textured paper, with a gutter shadow and stacked page edges" loading="lazy" width="1600" height="1000"></div><figcaption>The paper theme on a tablet: grain, fibres and mottling, a shadowed gutter with its crease, and the stacked edges of the pages still to come.</figcaption></figure>
+
+    <div class="grid g3" style="margin-top:28px">
+      <div class="card reveal"><h4>The book, seen from above</h4><p>The edges are drawn from the book's real page count, with every leaf the same thickness. Pages you've read stack on the left and the rest on the right. A fine line marks every 20 pages and a firmer one every 100, and ribbons hang at their true depth.</p></div>
+      <div class="card reveal d1"><h4>True page numbers</h4><p>“Page 459–460 of 589.” Every chapter is counted in the background, one at a time, so page turns always come first. Until the count is done, the number is an estimate marked with “~”.</p></div>
+      <div class="card reveal d2"><h4>Stacks that move with you</h4><p>A leaf in mid-turn sits between the stacks. Dragging the slider moves them live, and a jump through Contents, search or the slider slides them to the new thickness in half a second.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap split rev">
+    <div class="reveal">
+      <div class="eyebrow"><span class="tag">Try it · page turn</span></div>
+      <h3>The paper curl</h3>
+      <p class="muted">In Aura the leaf is a mesh rolled around a cylinder that follows your finger. Drag up or down and the roll tilts. Shading follows the curve, the roll casts a shadow on the page beneath, and the radius shrinks to nothing so the leaf lands flat. On a single page the back of the paper shows the text faintly mirrored through it.</p>
+      <ul class="list">
+        <li><b>Spreads:</b> the right leaf turns over the spine, and its back is the next left page.</li>
+        <li><b>Curl or Slide</b>, chosen in Aa. <b>Reduce Motion</b> cross-fades instead.</li>
+        <li><b>Page-turn sound:</b> a rustle made on the device from band-passed noise, fibre crackles and a settling thump, in four variants. It stays silent on silent or vibrate and while reading aloud. A light haptic tick plays as the page lands.</li>
+        <li><b>Follows the finger 1:1</b>, then settles on a critically damped spring that never overshoots.</li>
+      </ul>
+      <p class="faint" style="font-size:13px;margin-top:16px">The demo on the right is a simplified 2D version for the web. In the app the curl is a real cylinder mesh.</p>
+    </div>
+    <div class="reveal d1">
+      <div class="curl-stage" id="curl-stage" tabindex="0" aria-label="Interactive page-turn demo. Drag the right page to the left, or use the arrow keys.">
+        <canvas></canvas>
+        <span class="curl-hint">Drag the right-hand page to turn it ⟵</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span class="tag">Try it · Type &amp; layout</span></div>
+      <h3>Six themes, four presets, every detail adjustable.</h3>
+      <p class="muted">Choose a theme, a size, a preset or a typeface below, and the page changes as it does in the app. Select a few words on the page to highlight them, then undo it. Tap “Bookmark” to drop a silk ribbon.</p>
+    </div>
+    <div class="split wide-left" style="align-items:start">
+      <div class="reader-demo reveal" id="reader-demo">
+        <div class="spread">
+          <span class="edges-l"></span><span class="edges-r"></span>
+          <span class="ribbon" aria-hidden="true"></span>
+          <div class="pg">
+            <div class="run"><span>Pride and Prejudice</span><span>Chapter 1</span></div>
+            <p class="first">It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.</p>
+            <p>However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered the rightful property of some one or other of their daughters.</p>
+            <p>“My dear <span class="ghost" title="Tap a name: who is this?">Mr. Bennet</span>,” said his lady to him one day, “have you heard that <span class="ghost" title="Tap a place: what is this?">Netherfield Park</span> is let at last?”</p>
+            <div class="folio">1</div>
+          </div>
+          <div class="pg">
+            <div class="run"><span>Jane Austen</span><span>Page 2 of 312</span></div>
+            <p class="first">Mr. Bennet replied that he had not.</p>
+            <p>“But it is,” returned she; “for Mrs. Long has just been here, and she told me all about it.”</p>
+            <p>Mr. Bennet made no answer.</p>
+            <p>“Do you not want to know who has taken it?” cried his wife impatiently.</p>
+            <p>“<mark>You want to tell me, and I have no objection to hearing it.</mark>”</p>
+            <div class="folio">2</div>
+          </div>
+        </div>
+        <div class="reading-bar"><span>Page 1–2 of 312</span><span class="track"><i></i></span><span>~4 min left in chapter</span></div>
+        <div style="height:12px"></div>
+        <div class="toast" id="hl-toast" hidden role="status"><span>Highlighted</span><button type="button">Undo</button></div>
+      </div>
+      <div class="controls card reveal d1">
+        <div><span class="control-label">Theme</span><div class="theme-swatches" id="theme-swatches"></div></div>
+        <div><span class="control-label">Reading preset</span><div class="chips">
+          <button class="chip" data-preset="Comfortable" aria-pressed="true">Comfortable</button>
+          <button class="chip" data-preset="Dyslexia-friendly" aria-pressed="false">Dyslexia-friendly</button>
+          <button class="chip" data-preset="Low vision" aria-pressed="false">Low vision</button>
+          <button class="chip" data-preset="Focus" aria-pressed="false">Focus</button></div></div>
+        <div class="control-row"><label for="ctl-size">Type size · <span id="size-out">18 pt</span></label><input type="range" id="ctl-size" min="12" max="24" step=".5" value="15.5"></div>
+        <div class="control-row"><label for="ctl-lh">Line spacing</label><input type="range" id="ctl-lh" min="1.3" max="2.1" step=".05" value="1.62"></div>
+        <div><span class="control-label">Font</span><div class="chips"><button class="chip" data-font="serif" aria-pressed="true">Serif</button><button class="chip" data-font="sans" aria-pressed="false">Sans</button></div></div>
+        <div><span class="control-label">Highlight colour (Okabe–Ito, colour-blind-safe)</span><div class="chips">
+          <button class="chip on" data-hl="rgba(240,228,66,.38)" aria-label="Yellow"><i style="width:14px;height:14px;border-radius:50%;background:#F0E442;display:block"></i></button>
+          <button class="chip" data-hl="rgba(86,180,233,.38)" aria-label="Blue"><i style="width:14px;height:14px;border-radius:50%;background:#56B4E9;display:block"></i></button>
+          <button class="chip" data-hl="rgba(204,121,167,.38)" aria-label="Pink"><i style="width:14px;height:14px;border-radius:50%;background:#CC79A7;display:block"></i></button>
+          <button class="chip" data-hl="rgba(0,158,115,.38)" aria-label="Green"><i style="width:14px;height:14px;border-radius:50%;background:#009E73;display:block"></i></button>
+          <button class="chip" data-hl="rgba(230,159,0,.38)" aria-label="Orange"><i style="width:14px;height:14px;border-radius:50%;background:#E69F00;display:block"></i></button></div></div>
+        <div>
+          <label class="switch">Justify text <input type="checkbox" id="ctl-justify" checked></label>
+          <label class="switch">Hyphenation <input type="checkbox" id="ctl-hyph" checked></label>
+          <label class="switch">Paper texture and book depth <input type="checkbox" id="ctl-texture" checked></label>
+          <label class="switch">Bionic-style emphasis (reading aid) <input type="checkbox" id="ctl-bionic"></label>
+          <label class="switch">Focus: dim all but the current paragraph <input type="checkbox" id="ctl-focus"></label>
+        </div>
+        <div class="chips"><button class="chip" id="ctl-ribbon" aria-pressed="false">🎗 Bookmark</button><button class="chip" id="ctl-aloud" aria-pressed="false"><span aria-hidden="true">🎧</span> Read aloud</button></div>
+      </div>
+    </div>
+
+    <div class="gallery" style="margin-top:40px">
+      <figure class="reveal" data-zoom><div class="shot"><img src="assets/img/screens/type-layout.webp" alt="The Type and layout panel with size, presets, six themes, switches and font choices" loading="lazy" width="1600" height="930"></div><figcaption>Aa · Type &amp; layout: size, reading presets, six themes, Night when the system is dark, texture, and Serif / Sans / Heavier type.</figcaption></figure>
+      <figure class="reveal d1" data-zoom><div class="shot"><img src="assets/img/screens/reader-night.webp" alt="A spread in the Night theme" loading="lazy" width="1600" height="1000"></div><figcaption>Night. Black is true black for OLED, and Contrast is white on black with a yellow accent.</figcaption></figure>
+      <figure class="reveal d2" data-zoom><div class="shot"><img src="assets/img/screens/reader-verse.webp" alt="Verse quotations kept as indented lines" loading="lazy" width="1600" height="1000"></div><figcaption>Meaning is kept: verse lines and indents, emphasis, tables, figures, code, maths and alignment.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== GESTURES ============================== -->
+<section id="gestures">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span class="tag">Gesture grammar</span></div>
+      <h2>Gesture-first, <em>never gesture-only.</em></h2>
+      <p class="lede">Every gesture has a visible button too. A first-run coach teaches by doing, hints appear just when they're useful, and dotted “ghost underlines” show which names the companion can tell you about.</p>
+    </div>
+    <div class="grid g3">
+      <div class="gesture reveal"><div class="g-ico"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="4"/><circle cx="16" cy="16" r="10" opacity=".4"/></svg></div><div><h4>Tap anywhere</h4><p>Shows the reading menu, and another tap hides it. Tap the page edges to turn, if you like.</p></div></div>
+      <div class="gesture reveal d1"><div class="g-ico"><svg viewBox="0 0 32 32"><path d="M26 16H6M12 10l-6 6 6 6"/></svg></div><div><h4>Swipe to turn</h4><p>The page follows your finger. Volume keys, the keyboard and the mouse wheel turn pages too.</p></div></div>
+      <div class="gesture reveal d2"><div class="g-ico"><svg viewBox="0 0 32 32"><path d="M6 20h20"/><path d="M8 16h14" stroke-width="5" opacity=".35"/><circle cx="8" cy="16" r="2.5"/></svg></div><div><h4>Press, pause, then drag</h4><p>Highlights only after a deliberate drag, and an Undo toast stays for five seconds.</p></div></div>
+      <div class="gesture reveal"><div class="g-ico"><svg viewBox="0 0 32 32"><rect x="6" y="8" width="20" height="16" rx="3"/><path d="M11 14h10M11 18h6"/></svg></div><div><h4>Long-press a sentence</h4><p>Selects the sentence and opens Note, Copy, Explain, Translate, Define and Share.</p></div></div>
+      <div class="gesture reveal d1"><div class="g-ico"><svg viewBox="0 0 32 32"><path d="M26 6v20"/><path d="M22 10l4-4 4 4M22 22l4 4 4-4" transform="translate(-4 0)"/></svg></div><div><h4>Margin swipe</h4><p>Swipe up or down in the margin to change a highlight's colour.</p></div></div>
+      <div class="gesture reveal d2"><div class="g-ico"><svg viewBox="0 0 32 32"><path d="M10 22c-3-3-3-9 1-12M22 22c3-3 3-9-1-12"/><circle cx="16" cy="16" r="3"/></svg></div><div><h4>Pinch</h4><p>Changes the type size and keeps your line in place.</p></div></div>
+      <div class="gesture reveal"><div class="g-ico"><svg viewBox="0 0 32 32"><circle cx="12" cy="14" r="3"/><circle cx="20" cy="14" r="3"/><path d="M9 24c2-3 12-3 14 0"/></svg></div><div><h4>Two-finger tap or shake</h4><p>Undoes the last thing you did.</p></div></div>
+      <div class="gesture reveal d1"><div class="g-ico"><svg viewBox="0 0 32 32"><path d="M20 4v14l-4-3-4 3V4"/></svg></div><div><h4>Silk ribbons</h4><p>Tap the top-right corner, the top-bar button or press Ctrl+D. The ribbon drops in on a spring and swings to rest. The Ribbons tab in Contents lists them all.</p></div></div>
+      <div class="gesture reveal d2"><div class="g-ico"><svg viewBox="0 0 32 32"><path d="M8 16a8 8 0 1 0 3-6"/><path d="M8 6v5h5"/></svg></div><div><h4>“↩ Back to…”</h4><p>Every jump (Contents, slider, link, citation or search) leaves a pill that takes you back. Once you're back it reads “Return to…”.</p></div></div>
+    </div>
+
+    <div class="gallery" style="margin-top:40px">
+      <figure class="reveal" data-zoom><div class="shot"><img src="assets/img/screens/coach.webp" alt="First-run coach card: 1 of 7, learn by doing, Tap anywhere" loading="lazy" width="1600" height="1000"></div><figcaption>The first-run coach: “1 of 7 · learn by doing.”</figcaption></figure>
+      <figure class="reveal d1" data-zoom><div class="shot"><img src="assets/img/screens/reader-hint.webp" alt="A just-in-time hint about the dashed ribbon, with ghost underlines under names" loading="lazy" width="1600" height="1000"></div><figcaption>A just-in-time hint, with ghost underlines under names the companion knows.</figcaption></figure>
+      <figure class="reveal d2" data-zoom><div class="shot"><img src="assets/img/screens/highlight.webp" alt="A yellow highlight with a Highlighted, Undo toast and a margin-swipe hint" loading="lazy" width="1600" height="1000"></div><figcaption>Highlighted, with Undo one tap away and a hint about margin swipes.</figcaption></figure>
+      <figure class="reveal" data-zoom><div class="shot"><img src="assets/img/screens/text-actions.webp" alt="Long-press menu with five highlight colours and Note, Copy, Explain, Translate, Define, Share" loading="lazy" width="1600" height="1000"></div><figcaption>Long-press: five colour-blind-safe highlight colours and six actions.</figcaption></figure>
+      <figure class="reveal d1" data-zoom><div class="shot"><img src="assets/img/screens/reader-menu.webp" alt="The reading menu with page count, slider, Contents, Aa, Companion, Listen, Undo and More" loading="lazy" width="1600" height="930"></div><figcaption>The Reach bar: Contents · Aa · Companion · Listen · Undo · More, under a true page count.</figcaption></figure>
+      <figure class="reveal d2" data-zoom><div class="shot"><img src="assets/img/screens/reader-cover.webp" alt="A book opened at its illustrated cover, with stacked page edges on the right" loading="lazy" width="1600" height="1000"></div><figcaption>A freshly opened book: every page is still in the right-hand stack.</figcaption></figure>
+    </div>
+
+    <div class="grid g2" style="margin-top:28px">
+      <div class="card reveal"><h4>Accessible by design</h4><ul class="list"><li>TalkBack custom actions for every gesture</li><li>Reduce Motion cross-fades, and Aura follows the system's Remove animations setting</li><li>Text and outlines at WCAG AA contrast, with panels set apart from the page</li><li>Adaptive refresh rate on Android 15 (API 35) and later</li></ul></div>
+      <div class="card reveal d1"><h4>Read aloud</h4><ul class="list"><li>System text-to-speech voices, with each word lit as it's spoken</li><li>Keeps going with the screen locked, through a foreground media service with Pause and Stop</li><li>Adjustable speed in Settings</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ============================== DOCUMENTS ============================== -->
+<section id="documents" class="tight">
+  <div class="wrap split">
+    <div class="reveal">
+      <div class="eyebrow"><span class="tag">Documents</span></div>
+      <h3>Papers lie on a desk, under a bulldog clip.</h3>
+      <p class="muted">Anything filed in a drawer opens as real sheets of paper: A4 (the default), Letter, Legal or A5, portrait or landscape, or “Fill the screen”. The text keeps your type size and flows inside each sheet's margins.</p>
+      <ul class="list">
+        <li><b>One page</b> is a clipboard: a single sheet under a steel clip. Swipe up to lift it by its bottom corner and flip it over the clip.</li>
+        <li><b>Two pages</b> make a stapled booklet opened flat, with a fold and two staples. The right page turns over the fold like a book. Auto shows two pages when they fit at nearly full size.</li>
+        <li>Sideways swipes still turn the page. You can switch off “Documents flip up” in Aa or Settings.</li>
+        <li><b>Original layout</b> is one tap away. EPUB and HTML open in a sandboxed WebView with no network and no scripts, and PDFs open through PdfRenderer.</li>
+      </ul>
+    </div>
+    <figure class="reveal d1" data-zoom><div class="shot"><img src="assets/img/screens/settings-appearance.webp" alt="Settings, Appearance: reading theme, page turn Paper curl or Slide, documents flip up, document paper A4 Letter Legal A5" loading="lazy" width="1600" height="1448"></div><figcaption>Settings → Appearance: themes, Paper curl or Slide, documents flipping up, and paper size.</figcaption></figure>
+  </div>
+</section>
+
+<!-- ============================== COMPANION ============================== -->
+<section id="companion-sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span class="tag">The Story Companion</span></div>
+      <h2>Answers in the book's own words, <em>never past your page.</em></h2>
+      <p class="lede">The companion runs entirely on your device and never uses a language model. Every answer is assembled from sentences you've already read, and each one links back to its page. If the book hasn't said it yet, Aura tells you so.</p>
+    </div>
+
+    <div class="companion reveal" id="companion">
+      <div class="comp-book">
+        <div class="run"><span>Pride and Prejudice · try the companion</span><span>Jane Austen</span></div>
+        <div class="comp-book-text"></div>
+      </div>
+      <div class="comp-panel">
+        <div class="handle" aria-hidden="true"></div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap">
+          <h3 style="margin:0">Companion</h3>
+          <button class="btn btn-ghost btn-sm" id="wind-back" type="button">Wind back</button>
+        </div>
+        <div class="progress-ctl"><label for="comp-progress" style="white-space:nowrap">How far you've read</label><input type="range" id="comp-progress" min="1" max="9" value="5"></div>
+        <div class="faint" style="font-size:12.5px;margin-top:-8px" id="comp-progress-out"></div>
+        <div>
+          <div class="dial" role="group" aria-label="Spoiler protection"><button aria-pressed="true">Strict</button><button aria-pressed="false">Light hints</button><button aria-pressed="false">Off</button></div>
+          <div class="faint" style="font-size:12.5px;margin-top:6px" id="dial-note">Only what you've read.</div>
+        </div>
+        <div class="chips">
+          <button class="chip" data-act="recap">Previously in this book</button>
+          <button class="chip" data-act="timeline">Timeline</button>
+          <button class="chip" data-act="map">Character map</button>
+          <button class="chip" data-act="explain">Explain this</button>
+        </div>
+        <div class="comp-out" aria-live="polite"></div>
+        <div class="chips" style="gap:6px">
+          <button class="chip" data-ask="Who is Bingley?">Who is Bingley?</button>
+          <button class="chip" data-ask="What did Darcy say about Elizabeth?">What did Darcy say about Elizabeth?</button>
+          <button class="chip" data-ask="Who marries Elizabeth?">Who marries Elizabeth?</button>
+        </div>
+        <form class="ask" id="ask-form"><input id="ask-input" placeholder="Who is…? What happened to…?" aria-label="Ask the book"><button class="btn btn-gold btn-sm" type="submit">Ask</button></form>
+      </div>
+    </div>
+    <p class="faint reveal" style="font-size:13px;margin-top:14px">This web demo uses the same approach as the app on a short excerpt: retrieval limited to the pages you've read, extractive answers and citations. The app uses BM25 over position-tagged passages, with its own sentence splitter and entity extraction.</p>
+
+    <div class="grid g4" style="margin-top:40px">
+      <div class="card reveal"><h4>Who / what is this?</h4><p>Tap a name to see a card for that character, place or term: how many times they've been mentioned so far, what the book has said about them, and who they've been seen with.</p></div>
+      <div class="card reveal d1"><h4>Ask the book</h4><p>Ask in your own words. The answer is quoted and cited, and when the book hasn't said it yet Aura tells you so.</p></div>
+      <div class="card reveal d2"><h4>Previously in this book</h4><p>A recap sized to how long you've been away. You choose when it appears: after 3 days, a week, 2 weeks, or never.</p></div>
+      <div class="card reveal d3"><h4>Explain this</h4><p>Long-press a passage to see earlier passages that connect to it. If nothing does yet, Aura says so plainly.</p></div>
+      <div class="card reveal"><h4>Timeline</h4><p>Events in story order, up to your page.</p></div>
+      <div class="card reveal d1"><h4>Character map</h4><p>Relationships so far, built from who appears with whom. People you haven't met don't exist here yet.</p></div>
+      <div class="card reveal d2"><h4>Series memory</h4><p>Carries what you learned in one volume into the next.</p></div>
+      <div class="card reveal d3"><h4>Spoiler dial &amp; wind back</h4><p>Strict, Light hints (“appears again later”) or Off for rereads. Wind back makes the companion forget everything past a chosen page, and SpoilerGuard checks every answer last. You can report a spoiler in one tap.</p></div>
+    </div>
+    <p class="muted reveal" style="font-size:14px;margin-top:18px">Entity extraction groups aliases, so Darcy and Mr. Darcy are one person, and sorts names into characters, places and terms. Publishers can reserve text-and-data-mining rights (TDMRep) to switch the companion off for their titles.</p>
+
+    <div class="gallery" style="margin-top:34px">
+      <figure class="reveal" data-zoom><div class="shot"><img src="assets/img/screens/companion.webp" alt="The Companion panel answering Who is Ahab, with cited quotes, the spoiler dial and Report a spoiler" loading="lazy" width="1600" height="930"></div><figcaption>“Knows the book up to 2%.” Each answer quotes the page it came from.</figcaption></figure>
+      <figure class="reveal d1" data-zoom><div class="shot"><img src="assets/img/screens/companion-map.webp" alt="The People tab showing a character map that grows as you read" loading="lazy" width="1600" height="930"></div><figcaption>People: the character map, with mention counts, and places and terms below.</figcaption></figure>
+      <figure class="reveal d2" data-zoom><div class="shot"><img src="assets/img/screens/settings-companion.webp" alt="Settings, Companion: spoiler protection and the recap break" loading="lazy" width="1600" height="1448"></div><figcaption>Settings → Companion: spoiler protection, and when “Previously in this book” appears.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ============================== DICTIONARY ============================== -->
+<section id="dictionary">
+  <div class="wrap split">
+    <div class="reveal">
+      <div class="eyebrow"><span class="tag">Offline dictionary</span></div>
+      <h2>Finds the meaning that fits <em>this sentence.</em></h2>
+      <p class="lede">Aura bundles Princeton WordNet 3.0 for modern senses, examples and synonyms, and Webster's 1913 for the senses the classics were written in. It works with no connection at all.</p>
+      <ul class="list">
+        <li><b>Word forms:</b> WordNet's morphy rules plus lists of irregular forms. “Wolves” finds wolf, “went” finds go, and “stopped” finds stop.</li>
+        <li><b>Choosing the meaning:</b> a simplified Lesk algorithm compares each sense with the twelve words on either side. The grammar just before the word narrows the part of speech, and a lowercase word skips proper names, so “nice” isn't the city.</li>
+        <li><b>Honest labels:</b> the card says “In this sentence” only when the context supports the choice, and “Most common meaning” otherwise.</li>
+        <li><b>Webster's 1913</b> senses appear in the chosen part of speech, current senses first, with the one that fits marked.</li>
+        <li><b>Earlier in this book:</b> up to three sentences you've already read that use the word.</li>
+        <li>Save the word to your word list, or translate it.</li>
+      </ul>
+      <p class="muted" style="margin-top:20px">Try it with the words in this sentence: <span class="serif" style="font-size:20px;color:var(--cream)">“Have you heard that Netherfield Park is <span class="chip" data-word="let" tabindex="0" role="button" style="font-size:15px;padding:4px 10px">let</span> at last? He had a pleasant <span class="chip" data-word="countenance" tabindex="0" role="button" style="font-size:15px;padding:4px 10px">countenance</span> and noble <span class="chip" data-word="mien" tabindex="0" role="button" style="font-size:15px;padding:4px 10px">mien</span>; those who <span class="chip" data-word="waited" tabindex="0" role="button" style="font-size:15px;padding:4px 10px">waited</span> on him spoke of his <span class="chip" data-word="fortune" tabindex="0" role="button" style="font-size:15px;padding:4px 10px">fortune</span>. She is <span class="chip" data-word="tolerable" tabindex="0" role="button" style="font-size:15px;padding:4px 10px">tolerable</span>.”</span></p>
+    </div>
+    <div class="grid reveal d1" style="gap:20px">
+      <div class="dict" id="dict-card" aria-live="polite"></div>
+      <figure data-zoom><div class="shot"><img src="assets/img/screens/dictionary.webp" alt="The real dictionary card for disposition: most common meaning, other meanings, Webster's 1913 with fits here, Save word, Translate, Offline" loading="lazy" width="1600" height="1000"></div><figcaption>In the app: “disposition”, with Webster's 1913 marking the sense that fits here. Offline.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="tight" id="search">
+  <div class="wrap split rev">
+    <div class="reveal">
+      <div class="eyebrow"><span class="tag">Search inside a book</span></div>
+      <h3>Find anything, without spoiling a thing.</h3>
+      <p class="muted">Results appear as you type, and case, accents, curly quotes and dashes don't get in the way. Matches are grouped by chapter. Matches in pages you haven't read stay behind “Show · may spoil”, and a ◀ n of N ▶ control steps through the matches on the page.</p>
+    </div>
+    <figure class="reveal d1" data-zoom><div class="shot"><img src="assets/img/screens/search.webp" alt="Searching Ahab: 6 matches in 1 chapter, 512 more in pages you haven't read yet, Show may spoil" loading="lazy" width="1600" height="930"></div><figcaption>“512 more in pages you haven't read yet · Show · may spoil”</figcaption></figure>
+  </div>
+</section>
+
+<!-- ============================== MEMORY / EXPORT / FORMATS ============================== -->
+<section id="formats">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span class="tag">Bring anything · take everything</span></div>
+      <h2>Many formats in. <em>Your notes out.</em></h2>
+    </div>
+    <div class="formats reveal">
+      <div class="fmt"><b>EPUB</b><span>2 &amp; 3: metadata, series, nav/NCX, footnotes, endnotes, fixed layout</span></div>
+      <div class="fmt"><b>PDF</b><span>Repaired: headers, page numbers, hyphens, ligatures and paragraphs fixed</span></div>
+      <div class="fmt"><b>DOCX</b><span>Word documents</span></div>
+      <div class="fmt"><b>HTML</b><span>Web pages and articles</span></div>
+      <div class="fmt"><b>MD</b><span>Markdown notes</span></div>
+      <div class="fmt"><b>TXT</b><span>Gutenberg boilerplate stripped, lines unwrapped, chapters and verse detected</span></div>
+      <div class="fmt"><b>GUT</b><span>Project Gutenberg downloads and Gutendex search</span></div>
+    </div>
+    <div class="grid g3" style="margin-top:28px">
+      <div class="card reveal"><h4>One semantic model</h4><p>Every format becomes the same model of the book, which keeps verse lines and indents, tables, figures, code, maths text, emphasis, meaningful alignment and language tags. EPUBs with DRM are refused politely, and TDMRep opt-outs are respected.</p></div>
+      <div class="card reveal d1"><h4>PDF repair</h4><p>Running headers and page numbers are removed, hyphens rejoined and ligatures fixed, and paragraphs and headings are rebuilt from the page geometry. A quality gate falls back to the original layout when it should.</p></div>
+      <div class="card reveal d2"><h4>Memory &amp; export</h4><p>Highlights, notes, a word list and spaced resurfacing. Export through the share sheet to Markdown / Notion, Obsidian or Readwise CSV, or export everything at once.</p></div>
+    </div>
+    <div class="swatches reveal" style="margin-top:24px">
+      <span class="swatch"><i style="background:#F0E442"></i>Yellow</span><span class="swatch"><i style="background:#56B4E9"></i>Blue</span><span class="swatch"><i style="background:#CC79A7"></i>Pink</span><span class="swatch"><i style="background:#009E73"></i>Green</span><span class="swatch"><i style="background:#E69F00"></i>Orange</span>
+      <span class="faint" style="font-size:13px;align-self:center">The Okabe–Ito highlight palette, distinguishable with colour blindness.</span>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ============================== READING ROOM ============================== -->
+<section id="room">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span class="tag">The reading room · OpenGL ES 3.0</span></div>
+      <h2>Your library, <em>as a room you can walk into.</em></h2>
+      <p class="lede">Everything the grid can do also works in a 3D room. Walk across oak floors, take books down from their shelves, and read by lamplight, firelight or sun.</p>
+    </div>
+    <div class="room-hero reveal" id="room-view">
+      <img src="assets/img/room.svg" alt="Illustration of the reading room">
+      <canvas aria-hidden="true"></canvas>
+      <div class="overlay">
+        <div class="chips" role="group" aria-label="Time of day">
+          <button class="chip" data-tod="Day" aria-pressed="false">☀ Day</button>
+          <button class="chip" data-tod="Golden hour" aria-pressed="false">◐ Golden hour</button>
+          <button class="chip" data-tod="Night" aria-pressed="true">☾ Night</button>
+        </div>
+        <div class="chips" role="group" aria-label="Weather">
+          <button class="chip" data-wx="Clear" aria-pressed="true">Clear</button>
+          <button class="chip" data-wx="Rain" aria-pressed="false">Rain</button>
+          <button class="chip" data-wx="Thunderstorm" aria-pressed="false">Storm</button>
+          <button class="chip" data-wx="Snow" aria-pressed="false">Snow</button>
+          <button class="chip" data-wx="Fog" aria-pressed="false">Fog</button>
+        </div>
+        <span class="tod-label">Night · Clear</span>
+      </div>
+    </div>
+    <p class="faint reveal" style="font-size:13px;margin-top:12px">This is an illustration drawn for the website, and the buttons above it are a sketch of the effect. In the app the room is rendered in real time with HDR lighting, shadows, bloom and ray-marched light shafts.</p>
+
+    <div class="feature-cols" style="margin-top:40px">
+      <div class="card reveal"><h4>Rendering</h4><ul class="list"><li>Linear HDR with 4× MSAA, dual-filter bloom, an ACES filmic curve, film grain and vignette</li><li>Sun or moonlight through two windows, with a 2048² hardware-PCF shadow map</li><li>Light shafts ray-marched through dusty air, with motes that sparkle only inside the beams</li><li>Six flickering lights: chandelier, banker's lamp, sconces, fire and candles</li><li>Bump detail from every texture, polished wood and brass that reflect the windows, and darkening deep in shelves and corners</li></ul></div>
+      <div class="card reveal d1"><h4>Time of day</h4><ul class="list"><li>Follows the clock, or set it by hand</li><li><b>Day:</b> patches of sunlight on the floor</li><li><b>Golden hour:</b> low light across the bookcases opposite</li><li><b>Night:</b> moonlight, with the lamps and the fire lit</li></ul></div>
+      <div class="card reveal d2"><h4>Weather</h4><ul class="list"><li>Clear, rain, thunderstorm, snow or fog</li><li>Rain beads and runs down the glass, and frost creeps in from the corners</li><li>The skies turn overcast and the lamps come on</li><li>Lightning lights the room through the windows, followed by rolling thunder</li><li>Optional live weather for your area (rounded to about 10 km), from the free Open-Meteo service</li></ul></div>
+      <div class="card reveal"><h4>Furnishings</h4><ul class="list"><li>A working fireplace with procedural flames, ember-cracked logs, and candles on a marble mantel</li><li>Velvet curtains on tie-backs, oak ceiling beams and gilt-framed oil landscapes</li><li>Every surface painted procedurally, with no image files</li></ul></div>
+      <div class="card reveal d1"><h4>Things to touch</h4><ul class="list"><li>A grandfather clock that keeps real time. Tap it for the time and your week's reading</li><li>A globe that spins</li><li>A library ladder that rolls along its brass rail</li><li>A fire that flares when you tap it</li></ul></div>
+      <div class="card reveal d2"><h4>Sound, all synthesised</h4><ul class="list"><li>A crackling fire that grows louder as you near it</li><li>Tick and tock, footsteps on oak, a creaking door</li><li>The ladder, a book sliding out, a chime</li></ul></div>
+      <div class="card reveal"><h4>Walking</h4><ul class="list"><li>Drag to look around, tap the floor to walk, pinch to lean in</li><li>Collision-aware routes around the table, globe, hearth and ladder</li><li>A gentle sway with each footstep</li></ul></div>
+      <div class="card reveal d1"><h4>Library features in the room</h4><ul class="list"><li><b>Find a book:</b> matches glow on the shelves, and the one you choose is brought to you and taken down</li><li>New books and Gutenberg classics are carried to your hand</li><li><b>The held-book card:</b> read or continue, shelves, mark finished, export highlights, remove</li><li><b>On the table:</b> your current book lies open at your place, showing its real text, beside a note card with today's resurfaced highlight</li><li>An “Other devices” bookcase holds synced books</li></ul></div>
+      <div class="card reveal d2"><h4>Bookcases</h4><ul class="list"><li>Create, rename, take down, and choose the order of books</li><li><b>Place on a shelf:</b> hold a book and tap any shelf, and it stays exactly there until you choose “Let Aura shelve it”</li><li>Each case has a brass nameplate. Tap it to rename the case, and the new name is used everywhere</li><li>Naming a case of antiques turns it into a new shelf of your own</li><li>Every shelf remembers which case it belongs to</li></ul></div>
+      <div class="card reveal"><h4>The archive cabinet</h4><ul class="list"><li>A 4 × 6 card catalogue for documents, with drawers that slide out to show manila folders</li><li>Label, relabel and fill drawers, and move documents between drawers and shelves</li><li>Word, text, Markdown and HTML files, and PDFs under about 80,000 characters, are filed in “Documents” automatically. EPUBs and Gutenberg downloads always go on the shelves</li></ul></div>
+      <div class="card reveal d1"><h4>Wings: the library grows</h4><ul class="list"><li>Each wing adds 15 bookcases and a 24-drawer cabinet, with its own wallpaper and rug</li><li>Build one from the ⌂ chip, or tap the open doors</li><li>Walk between wings through the doors. Bookcases, drawers and placed books keep their places across wings</li></ul></div>
+      <div class="card reveal d2"><h4>Books with a life story</h4><ul class="list"><li>Reading wears them: faded colour and rubbed corners</li><li>Neglect lets dust settle on top, and taking a dusty book down blows it off in a puff</li><li>Paper flags stick out where you highlighted, in the highlight's colour. Tap one to open the book there</li><li>A silk ribbon hangs from any book with bookmarks</li></ul></div>
+    </div>
+
+    <div class="split" style="margin-top:50px">
+      <div class="reveal">
+        <div class="eyebrow"><span class="tag">The secret room</span></div>
+        <h3>Pull the crimson volume.</h3>
+        <p class="muted">On the bookcase left of the fireplace, pull the crimson book and prove it's you with your fingerprint, face or PIN. The whole bookcase swings open on its hinge into a hidden, candle-lit study.</p>
+        <p class="muted">Its “Private” bookcase holds the books you hide. Hidden books leave the shelves, search and the librarian until you unlock the room again.</p>
+        <p class="faint" style="font-size:13px">Click the bookcase to try it. The real room asks for biometrics first.</p>
+      </div>
+      <div class="secret-door reveal d1" id="secret-door" role="button" tabindex="0" aria-pressed="false" aria-label="Open the secret bookcase">
+        <div class="study">The hidden study<small>Private · 3 books</small></div>
+        <div class="case"><div class="shelf"></div><div class="shelf"></div><div class="shelf"></div><div class="shelf"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== LIBRARIAN ============================== -->
+<section id="librarian" class="tight">
+  <div class="wrap split">
+    <div class="reveal">
+      <div class="eyebrow"><span class="tag">The librarian</span></div>
+      <h2>A barn owl who knows <em>every page.</em></h2>
+      <p class="lede">The owl sits on a brass perch, turns its head to follow you and blinks. It needs no AI.</p>
+      <ul class="list">
+        <li>Ask in your own words, typed or spoken: where something is, what's by whom, or what mentions a subject.</li>
+        <li>It copes with typos and filler words, and searches inside every book and document using BM25 over a text index for each book.</li>
+        <li>When it answers, it flies to the right bookcase or cabinet and perches there while you walk over.</li>
+        <li>“Open at this passage” opens the book at the match, with a pill to take you back to your place.</li>
+      </ul>
+    </div>
+    <div class="owl-chat reveal d1">
+      <div class="owl-head">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="40" rx="16" ry="20" fill="#c99a5b"/><path d="M32 12c12 0 15 8 15 14s-6 13-15 13-15-7-15-13 3-14 15-14z" fill="#f6ead2"/><g class="owl-blink"><circle cx="26" cy="26" r="3.5" fill="#1a0f07"/><circle cx="38" cy="26" r="3.5" fill="#1a0f07"/></g><path d="M32 30l-2 4 2 3 2-3z" fill="#b8863d"/><path d="M14 58h36" stroke="#c0924e" stroke-width="3" stroke-linecap="round"/></svg>
+        <div><h4>The librarian</h4><span class="faint" style="font-size:13px">Ask where anything is, or what's inside it</span></div>
+      </div>
+      <div class="owl-log" id="owl-log" aria-live="polite"><div class="bubble owl">“Good evening. I know every shelf and every drawer here, and every page inside them. What are you looking for?”</div></div>
+      <div class="owl-suggest">
+        <button class="chip" data-owl="where's frankenstien">where's frankenstien</button>
+        <button class="chip" data-owl="what do I have by jane austen">by Jane Austen?</button>
+        <button class="chip" data-owl="anything about the sea">anything about the sea</button>
+        <button class="chip" data-owl="my lease">my lease</button>
+      </div>
+      <form id="owl-form"><input id="owl-input" placeholder="Where is…  /  anything about…" aria-label="Ask the librarian"><button class="btn btn-gold btn-sm" type="submit">Ask</button></form>
+    </div>
+  </div>
+</section>
+
+<section id="exam" class="tight">
+  <div class="wrap split rev">
+    <div class="reveal">
+      <div class="eyebrow"><span class="tag">The owl's exam</span></div>
+      <h3>A quiz made from your own highlights.</h3>
+      <p class="muted">Fill-the-gap and “which book?” cards, built from passages you've marked. Leitner spacing brings a missed card back in ten minutes and lets cards you know drift out to weeks. The owl hops when you're right and shakes its head when you're not. Sync status and your weekly reading time sit alongside, with settings one tap away.</p>
+    </div>
+    <div class="quiz card reveal d1" id="quiz">
+      <div style="display:flex;justify-content:space-between;align-items:center"><span class="tag qkind"></span><svg id="quiz-owl" width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="40" rx="16" ry="20" fill="#c99a5b"/><path d="M32 12c12 0 15 8 15 14s-6 13-15 13-15-7-15-13 3-14 15-14z" fill="#f6ead2"/><circle cx="26" cy="26" r="3.5" fill="#1a0f07"/><circle cx="38" cy="26" r="3.5" fill="#1a0f07"/><path d="M32 30l-2 4 2 3 2-3z" fill="#b8863d"/></svg></div>
+      <div class="qcard"></div>
+      <div class="opts"></div>
+      <div class="qfeed muted" style="min-height:22px;font-size:14px" aria-live="polite"></div>
+      <div class="leitner"></div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ============================== GROUPS & SYNC ============================== -->
+<section id="groups">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span class="tag">Study groups &amp; sync</span></div>
+      <h2>Share a shelf with a class. <em>No server, no accounts.</em></h2>
+      <p class="lede">A group lives in a cloud folder you share, encrypted end to end. Keys decide who can read which shelf, and signatures decide whose changes count.</p>
+    </div>
+    <div class="roles reveal">
+      <div class="role"><b>Owner</b><span>Signs the member list and lets people in</span></div>
+      <div class="role"><b>Editor</b><span>Adds and changes shared documents</span></div>
+      <div class="role"><b>Reader</b><span>Reads and joins the discussion</span></div>
+      <div class="role"><b>Guest</b><span>Can be limited to particular shelves</span></div>
+    </div>
+    <div class="split" style="margin-top:30px;align-items:start">
+      <div class="reveal">
+        <ul class="list">
+          <li>Each shelf or drawer has its own <b>AES key</b>, wrapped with <b>ECIES</b> for every member allowed to read it.</li>
+          <li>The owner signs the member list with <b>ECDSA P-256</b>, and each member signs their own change journal. Every device ignores changes the author's role doesn't allow.</li>
+          <li><b>Invites:</b> a join request carries an HMAC proof made with the invite's secret, and the owner approves it.</li>
+          <li>Removing a member, or taking a shelf away from them, gives the affected shelves new keys.</li>
+          <li>Shared documents arrive on the group's bookcases and drawers in your room, each with its own discussion thread.</li>
+          <li>The cryptography has its own test suite.</li>
+        </ul>
+      </div>
+      <pre class="crypto reveal d1" aria-label="How a group's keys fit together"><span class="c"># group folder (in your own cloud)</span>
+members.json      <span class="k">signed</span> ECDSA-P256(owner)
+shelf/Thesis/
+  key.Owner       <span class="k">ECIES</span>(AES-256 shelf key → owner)
+  key.Editor·Ana  <span class="k">ECIES</span>(AES-256 shelf key → Ana)
+  chapter2.docx   <span class="g">AES-GCM</span>(shelf key)
+journal/Ana.log   <span class="k">signed</span> by Ana · role checked on read
+invite.req        <span class="k">HMAC</span>(invite secret) → owner approves
+
+<span class="c"># Ana leaves → Thesis gets a new key</span></pre>
+    </div>
+
+    <div class="split" style="margin-top:60px">
+      <figure class="reveal" data-zoom><div class="shot"><img src="assets/img/screens/settings-sound-sync.webp" alt="Settings: Sound and touch with page-turn sound, volume and haptics; Sync across devices with Create sync file and Use existing file" loading="lazy" width="1600" height="1448"></div><figcaption>Settings → Sound &amp; touch, and Sync across devices.</figcaption></figure>
+      <div class="reveal d1">
+        <div class="eyebrow"><span class="tag">Encrypted sync</span></div>
+        <h3>One file, wherever you choose.</h3>
+        <p class="muted">Aura keeps one encrypted sync file wherever you like: Google Drive, Dropbox or any folder. It's locked with a passphrase that never leaves your devices, so not even the cloud can read it.</p>
+        <ul class="list">
+          <li><b>AES-256-GCM</b> with a PBKDF2-SHA256 passphrase key, wrapped by the Android Keystore</li>
+          <li><b>Smart merging:</b> your position comes from the most recent device and your furthest point from whichever got furthest. Annotations are combined, and deletions are remembered</li>
+          <li>Highlights are moved by their text when two devices have different editions of a book</li>
+          <li>“Continuing where you left off on …” when you open a book you were reading elsewhere</li>
+          <li>Syncs when you open or leave the app, and when you close a book</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PRIVACY ============================== -->
+<section id="privacy" class="tight">
+  <div class="wrap">
+    <div class="card reveal" style="padding:44px">
+      <div class="split" style="gap:40px">
+        <div>
+          <div class="eyebrow"><span class="tag">Private by design</span></div>
+          <h2 style="font-size:clamp(32px,4vw,48px)">Everything stays on this device.</h2>
+          <p class="muted">Books, highlights, notes and reading positions live only on your device. There are no ads, no trackers and no analytics. Aura goes online only to download public-domain books you choose, or, if you turn it on, to fetch the weather for the reading room.</p>
+          <div class="chips" style="margin-top:18px"><span class="chip on check">Local-first</span><span class="chip on check">Export everything</span><span class="chip on check">Delete everything</span><span class="chip on check">No language model</span></div>
+        </div>
+        <figure data-zoom><div class="shot"><img src="assets/img/screens/settings-privacy.webp" alt="Settings, Privacy and your data, with Export everything and Delete all data" loading="lazy" width="1560" height="420"></div><figcaption>Settings → Privacy &amp; your data.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== UNDER THE HOOD ============================== -->
+<section id="engine">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span class="tag">Under the hood</span></div>
+      <h2>Built like an engine: <em>a portable core, a native shell.</em></h2>
+    </div>
+    <div class="grid g2">
+      <div class="card reveal"><h4><code>core/</code> · pure Kotlin/JVM</h4><p>The semantic book model, ingestion, the index limited to your reading position, entities, the companion, the librarian, groups, sync, and memory &amp; export. It has no Android dependencies, so it is tested on the JVM and can be ported.</p></div>
+      <div class="card reveal d1"><h4><code>app/</code> · Jetpack Compose</h4><p>The StaticLayout typesetter and paginator, spring page physics, the gesture grammar, the reading and library screens, the OpenGL reading room, read-aloud, original layout and accessibility.</p></div>
+    </div>
+    <div class="table-wrap reveal" style="margin-top:24px">
+      <table class="table">
+        <thead><tr><th>Performance budget</th><th>Target</th><th>How it's checked</th></tr></thead>
+        <tbody>
+          <tr><td>Touch to pixel while dragging</td><td>≤ 1 frame (16.7 ms)</td><td rowspan="5">Measured live by the app's performance monitor during your last reading session, and shown as PASS or MISS in Settings → Performance budgets. An optional overlay shows them while you read.</td></tr>
+          <tr><td>Page settle after release</td><td>≤ 200 ms</td></tr>
+          <tr><td>Turns without dropped frames</td><td>≥ 99%</td></tr>
+          <tr><td>Open a book you were reading</td><td>≤ 400 ms</td></tr>
+          <tr><td>Re-layout after a type-size change</td><td>≤ 100 ms</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grid g4" style="margin-top:24px">
+      <div class="card reveal"><h4>Android 8+</h4><p>minSdk 26, targetSdk 36.</p></div>
+      <div class="card reveal d1"><h4>Compose 1.11</h4><p>Kotlin, Gradle 8.14 and AGP 8.13.</p></div>
+      <div class="card reveal d2"><h4>Tested</h4><p>JVM tests cover ingestion, spoiler gating, the companion, export, the dictionary, search, sync and group cryptography.</p></div>
+      <div class="card reveal d3"><h4>Open licences</h4><p>WordNet 3.0, Webster's 1913, Cormorant Garamond and Inter (SIL OFL).</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== SETTINGS GALLERY ============================== -->
+<section id="gallery" class="tight">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <div class="eyebrow"><span class="tag">Screens</span></div>
+      <h2>Straight from the app.</h2>
+      <p class="lede">Every screenshot on this page was taken from Aura running on an Android tablet emulator. Click any of them to enlarge it.</p>
+    </div>
+    <div class="gallery">
+      <figure class="reveal" data-zoom><div class="shot"><img src="assets/img/screens/discover.webp" alt="Discover" loading="lazy" width="1600" height="930"></div><figcaption>Discover · the curated shelf</figcaption></figure>
+      <figure class="reveal d1" data-zoom><div class="shot"><img src="assets/img/screens/reader-sepia.webp" alt="Sepia spread" loading="lazy" width="1600" height="1000"></div><figcaption>Sepia</figcaption></figure>
+      <figure class="reveal d2" data-zoom><div class="shot"><img src="assets/img/screens/dictionary.webp" alt="Dictionary" loading="lazy" width="1600" height="1000"></div><figcaption>The offline dictionary</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== ROADMAP ============================== -->
+<section id="roadmap" class="tight">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span class="tag">Honest about what's next</span></div>
+      <h3>Not built yet</h3>
+      <p class="muted">On-device OCR for scanned PDFs, MOBI/AZW3, MathML rendering, and iOS. For now, scanned PDFs open in their original layout and MOBI files get a clear message. Translation and full dictionary look-ups beyond the bundled ones hand the text to the translator and dictionary apps you already have installed.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CTA ============================== -->
+<section class="cta" id="get">
+  <div class="wrap">
+    <div class="card reveal">
+      <div class="eyebrow" style="justify-content:center"><span class="tag">Begin</span></div>
+      <h2>Your shelves are waiting.</h2>
+      <p class="lede" style="margin:0 auto 30px">Aura is a native Android app for phones and tablets. Build it from source with JDK 17+ and Android SDK 36, then install the APK.</p>
+      <pre class="crypto" style="max-width:640px;margin:0 auto 30px;text-align:left"><span class="c"># build &amp; install</span>
+./gradlew :core:test
+./gradlew :app:assembleDebug
+adb install -r app/build/outputs/apk/debug/app-debug.apk</pre>
+      <div class="hero-ctas" style="justify-content:center;margin:0">
+        <a class="btn btn-gold" href="features.html">See every feature</a>
+        <a class="btn btn-ghost" href="#top">Back to the top ↑</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#top" style="margin-bottom:12px">Aura</a>
+      <p style="margin:0;max-width:320px">The reading engine that understands the book you're in, and never spoils it.</p>
+    </div>
+    <div><h5>Read</h5><ul><li><a href="#reading">The page</a></li><li><a href="#gestures">Gestures</a></li><li><a href="#documents">Documents</a></li><li><a href="#search">Search</a></li></ul></div>
+    <div><h5>Understand</h5><ul><li><a href="#companion-sec">Story Companion</a></li><li><a href="#dictionary">Dictionary</a></li><li><a href="#librarian">The librarian</a></li><li><a href="#exam">The owl's exam</a></li></ul></div>
+    <div><h5>More</h5><ul><li><a href="#room">Reading room</a></li><li><a href="#groups">Groups &amp; sync</a></li><li><a href="#privacy">Privacy</a></li><li><a href="features.html">All features</a></li></ul></div>
+    <div class="legal"><span>© <span id="year">2026</span> Aura. Classic texts from Project Gutenberg are in the public domain.</span><span>Fonts: <a href="assets/licenses/OFL-CormorantGaramond.txt">Cormorant Garamond</a> · <a href="assets/licenses/OFL-Inter.txt">Inter</a> (SIL OFL)</span></div>
+  </div>
+</footer>
+
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged screenshot"><div><img src="" alt=""><p></p></div></div>
+<script src="js/main.js"></script>
+</body>
+</html>

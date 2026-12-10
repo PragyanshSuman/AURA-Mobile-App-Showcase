@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Every feature · Aura</title>
+  <meta name="description" content="The complete, searchable list of everything Aura does: reading, typesetting, gestures, the Story Companion, the offline dictionary, the 3D reading room, the librarian, study groups, sync, privacy and performance.">
+  <meta name="theme-color" content="#0d0a08">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ambience" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Aura home">
+      <svg viewBox="0 0 108 108" aria-hidden="true"><circle cx="54" cy="54" r="32" fill="none" stroke="#f3e2b8" stroke-opacity=".5" stroke-width="2.5"/><path fill="#faf7f0" d="M30 40Q42 34 52.5 40L52.5 72Q42 66.5 30 72Z"/><path fill="#f3e2b8" d="M55.5 40Q66 34 78 40L78 72Q66 66.5 55.5 72Z"/><path fill="none" stroke="#22324a" stroke-width="1.4" d="M35 47Q42 44 48 47M35 53Q42 50 48 53M35 59Q42 56 48 59M60 47Q66 44 73 47M60 53Q66 50 73 53"/></svg>
+      Aura
+    </a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="index.html#library">Library</a>
+      <a href="index.html#reading">Reading</a>
+      <a href="index.html#companion-sec">Companion</a>
+      <a href="index.html#room">Reading room</a>
+      <a href="index.html#privacy">Privacy</a>
+      <a href="features.html" aria-current="page">All features</a>
+      <a class="btn btn-gold btn-sm" href="index.html#get">Get Aura</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section style="padding-top:150px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow"><span class="tag">Feature index</span></div>
+      <h1 style="font-size:clamp(44px,6vw,76px)">Everything Aura does, <em>in one place.</em></h1>
+      <p class="lede">Every feature in the app, grouped the way you'll meet it. Type below to filter, for example “spoiler”, “owl”, “PDF” or “TalkBack”.</p>
+    </div>
+    <input class="search-features" id="feature-search" type="search" placeholder="Search features…" aria-label="Search features">
+
+    <div class="index-layout">
+      <nav class="index-nav" aria-label="Feature groups">
+        <a href="#f-home">Home &amp; navigation</a>
+        <a href="#f-library">Library, Discover, Shelves</a>
+        <a href="#f-formats">Formats &amp; ingestion</a>
+        <a href="#f-type">Typesetting</a>
+        <a href="#f-paper">Paper &amp; page edges</a>
+        <a href="#f-turn">Page turning</a>
+        <a href="#f-docs">Documents</a>
+        <a href="#f-gestures">Gestures &amp; input</a>
+        <a href="#f-guidance">Guidance</a>
+        <a href="#f-themes">Themes &amp; reading aids</a>
+        <a href="#f-a11y">Accessibility &amp; read aloud</a>
+        <a href="#f-companion">Story Companion</a>
+        <a href="#f-dict">Offline dictionary</a>
+        <a href="#f-search">Search &amp; jumps</a>
+        <a href="#f-memory">Highlights, memory &amp; export</a>
+        <a href="#f-room">3D reading room</a>
+        <a href="#f-roomlib">Library in the room</a>
+        <a href="#f-secret">The secret room</a>
+        <a href="#f-owl">Librarian &amp; exam</a>
+        <a href="#f-groups">Study groups</a>
+        <a href="#f-sync">Sync</a>
+        <a href="#f-privacy">Privacy &amp; settings</a>
+        <a href="#f-perf">Performance</a>
+        <a href="#f-arch">Architecture</a>
+        <a href="#f-next">Not built yet</a>
+      </nav>
+
+      <div>
+        <div class="index-group" id="f-home">
+          <h2>Home &amp; navigation</h2>
+          <p>A lamplit home in walnut and old gold.</p>
+          <ul class="list cols">
+            <li>A greeting for the time of day (morning, afternoon, evening)</li>
+            <li>A quote of the day, one for each day of the year</li>
+            <li>One search across your books, authors, shelves and genres</li>
+            <li>Continue Reading, with progress and your chapter (“Chapter 21 of 24”)</li>
+            <li>This week's reading time, books, currently reading and daily streak</li>
+            <li>Your library with filters and an Add Book tile</li>
+            <li>A highlight resurfaced from your notes</li>
+            <li>The curated public-domain shelf (39 classics with genres) in a carousel</li>
+            <li>A side rail on tablets and a bottom bar on phones</li>
+            <li>Destinations: Home, Library, Discover, Shelves, Reading room, Settings</li>
+            <li>Backdrop: a photo of your own reading room, saved the first time you stand at its doorway with the lamps lit</li>
+            <li>A painted study stands in as the backdrop until then</li>
+            <li>Type: Cormorant Garamond and Inter, bundled under the SIL OFL</li>
+            <li>First launch: “Your shelves are waiting”</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-library">
+          <h2>Library, Discover, Shelves</h2>
+          <ul class="list cols">
+            <li>Full library grid with search</li>
+            <li>Sort by Recent, Title, Author &amp; series, or Progress</li>
+            <li>Shelf chips: Reading, Unread, Finished and your own shelves</li>
+            <li>“On your other devices” ghost tiles for synced books</li>
+            <li>Discover: search all of Project Gutenberg through Gutendex</li>
+            <li>One-tap download of free classics</li>
+            <li>Genre chips on the curated shelf</li>
+            <li>Shelves shown as fanned stacks</li>
+            <li>Rename or take down a shelf</li>
+            <li>Generated covers: cloth over boards with gilt lettering</li>
+            <li>Three cover styles: framed Victorian, label with gilt bands, art-nouveau arch</li>
+            <li>The same cover style and colour for a book every time</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-formats">
+          <h2>Formats &amp; ingestion</h2>
+          <ul class="list cols">
+            <li>EPUB 2 and EPUB 3</li>
+            <li>OPF metadata and series</li>
+            <li>Navigation document and NCX table of contents</li>
+            <li>Footnotes and non-linear endnote documents</li>
+            <li>Fixed-layout detection</li>
+            <li>DRM-protected books refused politely</li>
+            <li>TDMRep: publishers' text-and-data-mining opt-out respected</li>
+            <li>HTML</li>
+            <li>Markdown</li>
+            <li>Plain text: Gutenberg boilerplate stripped, lines unwrapped</li>
+            <li>Plain text: chapter and verse detection</li>
+            <li>DOCX (Word)</li>
+            <li>PDF repair: running headers and page numbers removed</li>
+            <li>PDF repair: hyphens rejoined and ligatures fixed</li>
+            <li>PDF repair: paragraphs and headings rebuilt from geometry</li>
+            <li>Quality gate that falls back to the original layout</li>
+            <li>One semantic model for every format</li>
+            <li>Keeps verse lines and indents, tables, figures, code and maths text</li>
+            <li>Keeps emphasis, meaningful alignment and language tags</li>
+            <li>Original layout one tap away: EPUB/HTML in a sandboxed WebView with no network and no scripts</li>
+            <li>Original layout for PDF through PdfRenderer</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-type">
+          <h2>Typesetting</h2>
+          <ul class="list cols">
+            <li>Android StaticLayout with high-quality line breaking</li>
+            <li>Hyphenation for each language</li>
+            <li>HarfBuzz/Minikin shaping for every script</li>
+            <li>Widow and orphan control</li>
+            <li>Keep-with-next (headings stay with their text)</li>
+            <li>Chapter sinks</li>
+            <li>Fluid one- or two-page spreads</li>
+            <li>“Pages on screen” setting</li>
+            <li>Highlights, selection, the spoken word and ghost underlines drawn on the page</li>
+            <li>Justify and hyphenation switches</li>
+            <li>Type size and line spacing</li>
+            <li>Typefaces: Serif, Sans, Heavier</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-paper">
+          <h2>Paper &amp; page edges</h2>
+          <ul class="list cols">
+            <li>Procedural paper grain, fibres and mottling (a seamless tile)</li>
+            <li>Page vignette</li>
+            <li>Gutter shade, crease and the highlight where the paper bulges</li>
+            <li>Stacked page edges drawn from the book's real page count</li>
+            <li>Every leaf the same thickness, about 21 dp for 300 pages</li>
+            <li>Read leaves on the left, unread on the right</li>
+            <li>Fine line every 20 pages, firmer line every 100</li>
+            <li>Ribbons hang at their true depth in the stack</li>
+            <li>A leaf in mid-turn sits between the stacks</li>
+            <li>Dragging the slider moves the stacks live, with a page number</li>
+            <li>Jumps slide the stacks to their new thickness over half a second</li>
+            <li>True page numbers, e.g. “Page 459–460 of 589”</li>
+            <li>Background count of every chapter, with page turns first in line</li>
+            <li>Estimates marked with “~” until the count is done</li>
+            <li>“Paper texture and book depth” switch</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-turn">
+          <h2>Page turning</h2>
+          <ul class="list cols">
+            <li>Paper curl: a mesh rolled around a cylinder that follows your finger</li>
+            <li>Dragging up or down tilts the roll</li>
+            <li>Shading follows the curve, and the roll casts a shadow</li>
+            <li>Radius shrinks to nothing so the leaf lands flat</li>
+            <li>On spreads the right leaf turns over the spine, and its back is the next left page</li>
+            <li>On a single page the text shows faintly mirrored through the back</li>
+            <li>Pages recorded as vector pictures, with the next turn prepared while the page is still</li>
+            <li>Curl or Slide, chosen in Aa</li>
+            <li>Reduce Motion cross-fades</li>
+            <li>The page follows the finger 1:1</li>
+            <li>Settles on a critically damped spring that never overshoots</li>
+            <li>Page-turn sound synthesised on the device: band-passed noise, fibre crackles, a settling thump</li>
+            <li>Four sound variants with pitch and volume jitter</li>
+            <li>Silent on silent or vibrate and while reading aloud</li>
+            <li>Haptic tick as the page lands</li>
+            <li>Silk ribbon bookmarks that drop in with a spring and a damped swing</li>
+            <li>Bookmark by tapping the top-right corner, the top-bar button or Ctrl+D</li>
+            <li>Ribbons tab in Contents</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-docs">
+          <h2>Documents</h2>
+          <ul class="list cols">
+            <li>Documents lie on a desk as real sheets of paper</li>
+            <li>A4 (default), Letter, Legal or A5</li>
+            <li>Portrait or landscape</li>
+            <li>“Fill the screen”</li>
+            <li>Text keeps your type size and flows within each sheet's margins</li>
+            <li>One page: a clipboard sheet under a steel bulldog clip</li>
+            <li>Swipe up to lift a sheet by its bottom corner and flip it over the clip</li>
+            <li>Two pages: a stapled booklet opened flat, with a fold and two staples</li>
+            <li>Auto shows two pages when they fit at nearly full size</li>
+            <li>Sideways swipes still turn, and Slide slides vertically</li>
+            <li>“Documents flip up” switch in Aa and Settings</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-gestures">
+          <h2>Gestures &amp; input</h2>
+          <ul class="list cols">
+            <li>Gesture-first, never gesture-only: every gesture has a visible control</li>
+            <li>Tap to show or hide the reading menu</li>
+            <li>Swipe to turn</li>
+            <li>Press, pause and drag to highlight</li>
+            <li>Undo toast for five seconds after highlighting</li>
+            <li>Long-press to select a sentence</li>
+            <li>Long-press menu: Note, Copy, Explain, Translate, Define, Share</li>
+            <li>Margin swipe to change a highlight's colour</li>
+            <li>Pinch to change type size</li>
+            <li>Two-finger tap to undo</li>
+            <li>Shake to undo</li>
+            <li>Keyboard</li>
+            <li>Mouse wheel</li>
+            <li>Volume keys turn pages</li>
+            <li>Reach bar: Contents · Aa · Companion · Listen · Undo · More</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-guidance">
+          <h2>Guidance</h2>
+          <ul class="list cols">
+            <li>First-run coach: “1 of 7 · learn by doing”</li>
+            <li>Just-in-time hints</li>
+            <li>Ghost underlines show what the companion can explain</li>
+            <li>Margin-swipe hint after your first highlight</li>
+            <li>Ribbon hint</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-themes">
+          <h2>Themes &amp; reading aids</h2>
+          <ul class="list cols">
+            <li>Paper</li>
+            <li>Sepia</li>
+            <li>Cream</li>
+            <li>Night</li>
+            <li>Black (true black for OLED)</li>
+            <li>Contrast</li>
+            <li>Night automatically when the system is dark</li>
+            <li>Panels set apart from the page, with text and outlines at WCAG AA contrast</li>
+            <li>Theme picker that shows each theme as a miniature page</li>
+            <li>Preset: Comfortable</li>
+            <li>Preset: Dyslexia-friendly</li>
+            <li>Preset: Low vision</li>
+            <li>Preset: Focus</li>
+            <li>Bionic-style emphasis</li>
+            <li>Colour-blind-safe highlight colours (Okabe–Ito)</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-a11y">
+          <h2>Accessibility &amp; read aloud</h2>
+          <ul class="list cols">
+            <li>TalkBack custom actions for every gesture</li>
+            <li>Reduce Motion, following the system's Remove animations setting</li>
+            <li>Adaptive refresh rate on Android 15 (API 35) and later</li>
+            <li>Read aloud with system text-to-speech voices</li>
+            <li>Each word lit as it's spoken</li>
+            <li>Continues with the screen locked (a foreground media service)</li>
+            <li>Pause and Stop in the media notification</li>
+            <li>Adjustable speech rate</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-companion">
+          <h2>Story Companion</h2>
+          <p>On the device, deterministic, and never using a language model.</p>
+          <ul class="list cols">
+            <li>Every answer assembled from sentences you've already read</li>
+            <li>Every sentence cited and linked to its page</li>
+            <li>Retrieval limited to your reading position</li>
+            <li>Who-is / what-is-this cards for characters, places and terms</li>
+            <li>Mention counts and who appears with whom</li>
+            <li>Explain this: connections to earlier passages</li>
+            <li>Ask the book in your own words</li>
+            <li>Honest refusals when the book hasn't said it yet</li>
+            <li>“Previously in this book”, a recap sized to how long you've been away</li>
+            <li>Recap break: after 3 days, a week, 2 weeks, or never</li>
+            <li>Timeline of events up to your page</li>
+            <li>Character map from who appears with whom</li>
+            <li>Places &amp; terms</li>
+            <li>Series memory across volumes</li>
+            <li>Spoiler dial: Strict, Light hints, Off</li>
+            <li>Wind back: forget everything past a page</li>
+            <li>SpoilerGuard as the final filter</li>
+            <li>Report a spoiler</li>
+            <li>Entities group aliases (Darcy → Mr. Darcy)</li>
+            <li>Characters, places and terms told apart</li>
+            <li>“Knows the book up to N%”</li>
+            <li>Switched off for titles whose publishers opt out (TDMRep)</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-dict">
+          <h2>Offline dictionary</h2>
+          <ul class="list cols">
+            <li>Princeton WordNet 3.0: modern senses, examples and synonyms</li>
+            <li>Webster's 1913: the senses the classics were written in</li>
+            <li>Bundled with the app, copied out on first lookup, no network</li>
+            <li>Word forms through morphy rules and irregular-form lists (wolves → wolf, went → go)</li>
+            <li>Simplified Lesk algorithm using the 12 words either side</li>
+            <li>Grammar just before the word narrows the part of speech</li>
+            <li>Lowercase words skip proper names (“nice” isn't the city)</li>
+            <li>“In this sentence” only when the context supports it</li>
+            <li>“Most common meaning” otherwise</li>
+            <li>Webster's senses in the chosen part of speech, with the one that fits marked</li>
+            <li>Earlier in this book: up to three sentences you've read that use the word</li>
+            <li>Define looks up the word under your finger</li>
+            <li>Save word to your word list</li>
+            <li>Translate</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-search">
+          <h2>Search &amp; jumps</h2>
+          <ul class="list cols">
+            <li>Search inside a book as you type</li>
+            <li>Ignores case, accents, curly quotes and dashes</li>
+            <li>Results grouped by chapter</li>
+            <li>Matches in unread pages hidden behind “Show · may spoil”</li>
+            <li>◀ n of N ▶ navigator for matches on the page</li>
+            <li>Jump history: a “↩ Back to …” pill after every jump</li>
+            <li>The pill flips to “Return to …”</li>
+            <li>Jumps from Contents, the slider, links, citations and search</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-memory">
+          <h2>Highlights, memory &amp; export</h2>
+          <ul class="list cols">
+            <li>Five highlight colours: yellow, blue, pink, green, orange</li>
+            <li>Notes on passages</li>
+            <li>Word list</li>
+            <li>Spaced resurfacing of highlights</li>
+            <li>Export to Markdown / Notion</li>
+            <li>Export to Obsidian</li>
+            <li>Export to Readwise CSV</li>
+            <li>Export through the share sheet</li>
+            <li>Export highlights from the held-book card in the room</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-room">
+          <h2>3D reading room</h2>
+          <p>OpenGL ES 3.0. Everything the grid can do, as a room.</p>
+          <h3>Rendering</h3>
+          <ul class="list cols">
+            <li>Linear HDR with 4× MSAA</li>
+            <li>Dual-filter bloom</li>
+            <li>ACES filmic tone curve</li>
+            <li>Film grain and vignette</li>
+            <li>Sun or moonlight through two windows</li>
+            <li>2048² hardware-PCF shadow map</li>
+            <li>Ray-marched light shafts through dusty air</li>
+            <li>Motes that sparkle only inside the beams</li>
+            <li>Six flickering lights: chandelier, banker's lamp, sconces, fire, candles</li>
+            <li>Bump detail derived from each texture</li>
+            <li>Polished wood and brass reflecting the windows</li>
+            <li>Contact darkening in shelves and corners</li>
+          </ul>
+          <h3>Time of day &amp; weather</h3>
+          <ul class="list cols">
+            <li>Follows the clock, or set by hand</li>
+            <li>Day: sunlight patches on the floor</li>
+            <li>Golden hour: low light across the bookcases</li>
+            <li>Night: moonlight, with lamps and fire</li>
+            <li>Weather: clear, rain, thunderstorm, snow, fog</li>
+            <li>Rain beads and runs down the glass</li>
+            <li>Frost creeps in from the corners</li>
+            <li>Overcast skies, with the lamps coming on</li>
+            <li>Lightning through the windows, then rolling thunder</li>
+            <li>Optional live weather (area rounded to ~10 km) from Open-Meteo</li>
+          </ul>
+          <h3>Furnishings, touch &amp; sound</h3>
+          <ul class="list cols">
+            <li>Working fireplace with procedural flames and ember-cracked logs</li>
+            <li>Candles on a marble mantel</li>
+            <li>Velvet curtains on tie-backs</li>
+            <li>Oak ceiling beams</li>
+            <li>Gilt-framed oil landscapes</li>
+            <li>Every texture painted procedurally</li>
+            <li>Grandfather clock keeping real time (tap for the time and your week's reading)</li>
+            <li>A globe that spins</li>
+            <li>Ladder rolling on a brass rail</li>
+            <li>A fire that flares when tapped</li>
+            <li>Synthesised sound: crackling fire that grows louder as you near it</li>
+            <li>Synthesised sound: tick and tock, footsteps on oak, door creak</li>
+            <li>Synthesised sound: the ladder, a book sliding out, a chime</li>
+            <li>Drag to look, tap the floor to walk, pinch to lean in</li>
+            <li>Collision-aware walking around the table, globe, hearth and ladder</li>
+            <li>Footstep sway</li>
+          </ul>
+          <h3>Books with a life story</h3>
+          <ul class="list cols">
+            <li>Wear from reading: faded colour and rubbed corners</li>
+            <li>Dust settling on neglected books</li>
+            <li>Dust blown off in a puff when you take a book down</li>
+            <li>Paper flags where you highlighted, coloured like the highlight</li>
+            <li>Tap a flag to open the book there</li>
+            <li>A silk ribbon hanging from books with bookmarks</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-roomlib">
+          <h2>Library in the room</h2>
+          <ul class="list cols">
+            <li>Find a book: matches glow on the shelves</li>
+            <li>The book you pick is walked to and taken down for you</li>
+            <li>New books and Gutenberg classics are fetched to your hand</li>
+            <li>Bookcases: create, rename, take down, set the book order</li>
+            <li>Held-book card: read or continue, shelves, mark finished, export highlights, remove</li>
+            <li>Your current book lies open on the table at your place, showing its real text</li>
+            <li>A note card on the table with today's resurfaced highlight</li>
+            <li>“Other devices” bookcase for synced books</li>
+            <li>Place on a shelf: a book stays exactly where you put it</li>
+            <li>“Let Aura shelve it”</li>
+            <li>A brass nameplate on every bookcase; tap it to rename the case</li>
+            <li>Renaming a case renames the shelf everywhere</li>
+            <li>Built-in cases (Reading, Finished…) can take your own label</li>
+            <li>Naming a case of antiques turns it into a new shelf</li>
+            <li>Bookcases stay put: each shelf remembers its case</li>
+            <li>Archive cabinet: a 4 × 6 card catalogue for documents</li>
+            <li>Drawers slide out to show manila folders</li>
+            <li>Label, relabel and fill drawers</li>
+            <li>Move documents between drawers and shelves</li>
+            <li>Word, text, Markdown, HTML and short PDFs filed in “Documents” automatically</li>
+            <li>EPUBs and Gutenberg downloads always go on the shelves</li>
+            <li>Wings: each adds 15 bookcases and a 24-drawer cabinet</li>
+            <li>Each wing has its own wallpaper and rug</li>
+            <li>Build a wing from the ⌂ chip or the open doors</li>
+            <li>Walk between wings, with everything keeping its place</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-secret">
+          <h2>The secret room</h2>
+          <ul class="list cols">
+            <li>Pull the crimson volume on the bookcase left of the fireplace</li>
+            <li>Unlock with fingerprint, face or PIN</li>
+            <li>The bookcase swings open on its hinge</li>
+            <li>A hidden, candle-lit study</li>
+            <li>A “Private” bookcase for the books you hide</li>
+            <li>Hidden books leave the shelves, search and the librarian until you unlock</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-owl">
+          <h2>The librarian &amp; the owl's exam</h2>
+          <ul class="list cols">
+            <li>A barn owl on a brass perch, needing no AI</li>
+            <li>Turns its head to follow you and blinks</li>
+            <li>Ask typed or spoken, in your own words</li>
+            <li>“Where is …”, “what's by …”, “what mentions …”</li>
+            <li>Copes with typos and filler words</li>
+            <li>BM25 search inside every book and document, from a text index for each book</li>
+            <li>Flies to the right bookcase or cabinet and perches there</li>
+            <li>“Open at this passage”, with a pill back to your place</li>
+            <li>The owl's exam: fill-the-gap cards from your highlights</li>
+            <li>“Which book?” cards</li>
+            <li>Leitner spacing: misses back in ten minutes, known cards drift to weeks</li>
+            <li>The owl hops when you're right and shakes its head when you're wrong</li>
+            <li>Sync status and weekly reading time, with settings one tap away</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-groups">
+          <h2>Study groups</h2>
+          <ul class="list cols">
+            <li>Live in a shared cloud folder, end-to-end encrypted</li>
+            <li>No server and no accounts</li>
+            <li>Roles: Owner, Editor, Reader, Guest</li>
+            <li>An AES key for each shelf or drawer</li>
+            <li>Keys wrapped with ECIES for every member allowed to read</li>
+            <li>Guests can be limited to particular shelves</li>
+            <li>Member list signed by the owner with ECDSA P-256</li>
+            <li>Each member signs their own change journal</li>
+            <li>Changes outside the author's role are ignored on every device</li>
+            <li>Invite codes, with an HMAC proof and the owner's approval</li>
+            <li>Removing a member gives the affected shelves new keys</li>
+            <li>Shared documents on the group's bookcases and drawers in your room</li>
+            <li>A discussion thread for each shared document</li>
+            <li>Cryptography covered by its own tests</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-sync">
+          <h2>Sync</h2>
+          <ul class="list cols">
+            <li>One encrypted sync file you choose (Google Drive, Dropbox, any folder)</li>
+            <li>Create a sync file or use an existing one</li>
+            <li>AES-256-GCM</li>
+            <li>PBKDF2-SHA256 passphrase key, wrapped by the Android Keystore</li>
+            <li>Position: the latest wins</li>
+            <li>Furthest read: the maximum wins</li>
+            <li>Annotations combined, with deletions remembered</li>
+            <li>Highlights relocated by their text across editions</li>
+            <li>“Continuing where you left off on …”</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-privacy">
+          <h2>Privacy &amp; settings</h2>
+          <ul class="list cols">
+            <li>Local-first: books, highlights, notes and positions stay on the device</li>
+            <li>No ads, no trackers, no analytics</li>
+            <li>Goes online only for public-domain downloads and optional live weather</li>
+            <li>Export everything</li>
+            <li>Delete all data</li>
+            <li>Settings → Appearance: theme, page turn, documents flip up, paper size</li>
+            <li>Settings → Sound &amp; touch: page-turn sound, volume, haptics</li>
+            <li>Settings → Sync across devices</li>
+            <li>Settings → Companion: spoiler protection and the recap break</li>
+            <li>Settings → Read aloud</li>
+            <li>Settings → Privacy &amp; your data</li>
+            <li>Settings → Performance budgets</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-perf">
+          <h2>Performance</h2>
+          <ul class="list cols">
+            <li>Live performance monitor (logged under the AuraPerf tag)</li>
+            <li>PASS / MISS for each budget in Settings</li>
+            <li>Touch to pixel while dragging: one frame or less</li>
+            <li>Page settle after release</li>
+            <li>Turns without dropped frames</li>
+            <li>Time to open a book</li>
+            <li>Re-layout after a type-size change</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-arch">
+          <h2>Architecture</h2>
+          <ul class="list cols">
+            <li>core/: pure Kotlin/JVM with no Android dependencies</li>
+            <li>core/ingest, index, companion, dictionary, librarian, group, sync, memory</li>
+            <li>app/: the native Jetpack Compose shell</li>
+            <li>app/reader, library, room, perf, ui</li>
+            <li>JVM test suite: ingestion, spoiler gating, companion, export and more</li>
+            <li>Android 8.0+ (minSdk 26), targetSdk 36</li>
+            <li>Kotlin, Compose 1.11, Gradle 8.14, AGP 8.13</li>
+          </ul>
+        </div>
+
+        <div class="index-group" id="f-next">
+          <h2>Not built yet</h2>
+          <p>We'd rather say so plainly.</p>
+          <ul class="list cols">
+            <li>On-device OCR for scanned PDFs (they open in their original layout for now)</li>
+            <li>MOBI / AZW3 (they get a clear message)</li>
+            <li>MathML rendering</li>
+            <li>iOS</li>
+            <li>Translation and full dictionary look-ups beyond the bundled dictionaries hand the text to your installed apps</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html" style="margin-bottom:12px">Aura</a>
+      <p style="margin:0;max-width:320px">The reading engine that understands the book you're in, and never spoils it.</p>
+    </div>
+    <div><h5>Read</h5><ul><li><a href="index.html#reading">The page</a></li><li><a href="index.html#gestures">Gestures</a></li><li><a href="index.html#documents">Documents</a></li><li><a href="index.html#search">Search</a></li></ul></div>
+    <div><h5>Understand</h5><ul><li><a href="index.html#companion-sec">Story Companion</a></li><li><a href="index.html#dictionary">Dictionary</a></li><li><a href="index.html#librarian">The librarian</a></li><li><a href="index.html#exam">The owl's exam</a></li></ul></div>
+    <div><h5>More</h5><ul><li><a href="index.html#room">Reading room</a></li><li><a href="index.html#groups">Groups &amp; sync</a></li><li><a href="index.html#privacy">Privacy</a></li><li><a href="features.html">All features</a></li></ul></div>
+    <div class="legal"><span>© <span id="year">2026</span> Aura. Classic texts from Project Gutenberg are in the public domain.</span><span>Fonts: <a href="assets/licenses/OFL-CormorantGaramond.txt">Cormorant Garamond</a> · <a href="assets/licenses/OFL-Inter.txt">Inter</a> (SIL OFL)</span></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
