@@ -453,8 +453,10 @@
       <p class="lede">Everything the grid can do also works in a 3D room. Walk across oak floors, take books down from their shelves, and read by lamplight, firelight or sun.</p>
     </div>
     <div class="room-hero reveal" id="room-view">
-      <img src="assets/img/room.svg" alt="Illustration of the reading room">
-      <canvas aria-hidden="true"></canvas>
+      <img src="assets/img/room.svg" alt="A drawing of the reading room">
+      <canvas tabindex="0" aria-label="The reading room, rendered live. Drag to look around, tap the floor to walk, or use the arrow keys."></canvas>
+      <div class="room-hint">Drag to look · tap the floor to walk · tap the fire, globe, clock, ladder, drawers, owl, a spine or the crimson book</div>
+      <div class="room-toast" role="status" hidden></div>
       <div class="overlay">
         <div class="chips" role="group" aria-label="Time of day">
           <button class="chip" data-tod="Day" aria-pressed="false">☀ Day</button>
@@ -468,10 +470,14 @@
           <button class="chip" data-wx="Snow" aria-pressed="false">Snow</button>
           <button class="chip" data-wx="Fog" aria-pressed="false">Fog</button>
         </div>
-        <span class="tod-label">Night · Clear</span>
+        <div class="chips">
+          <button class="chip" data-room-sound aria-pressed="false">♪ Sound</button>
+          <button class="chip" data-room-full>⛶ Full screen</button>
+          <span class="tod-label">Night · Clear</span>
+        </div>
       </div>
     </div>
-    <p class="faint reveal" style="font-size:13px;margin-top:12px">This is an illustration drawn for the website, and the buttons above it are a sketch of the effect. In the app the room is rendered in real time with HDR lighting, shadows, bloom and ray-marched light shafts.</p>
+    <p class="faint reveal" style="font-size:13px;margin-top:12px">This is the app's own room, rendered live in your browser. Its geometry, procedural textures, shaders, lights and weather were ported from the app's source to WebGL2, so you can walk around it, change the hour and the weather, and touch things. The shelves hold a small demo library, and a few in-app features, such as finding and carrying books, the owl's quiz and the companion, are shown elsewhere on this page. Browsers without WebGL2 see a drawing of the room instead.</p>
 
     <div class="feature-cols" style="margin-top:40px">
       <div class="card reveal"><h4>Rendering</h4><ul class="list"><li>Linear HDR with 4× MSAA, dual-filter bloom, an ACES filmic curve, film grain and vignette</li><li>Sun or moonlight through two windows, with a 2048² hardware-PCF shadow map</li><li>Light shafts ray-marched through dusty air, with motes that sparkle only inside the beams</li><li>Six flickering lights: chandelier, banker's lamp, sconces, fire and candles</li><li>Bump detail from every texture, polished wood and brass that reflect the windows, and darkening deep in shelves and corners</li></ul></div>
@@ -720,6 +726,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk</pre>
 </footer>
 
 <div class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged screenshot"><div><img src="" alt=""><p></p></div></div>
+<script src="js/room3d.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

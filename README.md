@@ -11,13 +11,13 @@ The showcase site for **Aura**, a native Android reading app for phones and tabl
 
 ## Interactive demos
 
-Everything runs in the browser with plain JavaScript (`js/main.js`) and has no dependencies:
+Everything runs in the browser with plain JavaScript and has no dependencies:
 
 - **Type & layout:** six reading themes, four presets, size, spacing, fonts, justification, hyphenation, paper texture, bionic emphasis, focus mode, highlight with undo, ribbon bookmark and read-aloud word sync
 - **Page curl:** drag to turn a page, with spring settling
 - **Story Companion:** a reading-position slider, the spoiler dial, recap, timeline, character map, Explain, and Ask the book (BM25 limited to pages you've read, with honest refusals)
 - **Dictionary:** sense chosen from context, with Webster's 1913 senses
-- **Reading room:** time of day and weather on an illustrated room
+- **Reading room** (`js/room3d.js`): the app's 3D room, ported from its OpenGL ES 3.0 source to WebGL2. It has HDR lighting, shadow maps, 4× MSAA, bloom, ray-marched light shafts, procedural textures, flickering lamps and fire, five kinds of weather, three times of day and synthesised sound. You can walk, look around and touch the globe, clock, ladder, fire, drawers, owl, book spines and the lever that opens the secret bookcase. Browsers without WebGL2 get a drawing of the room instead.
 - **The secret bookcase**, **the librarian** (fuzzy search) and **the owl's exam** (Leitner boxes)
 
 ## Run locally
@@ -38,11 +38,12 @@ Upload the folder to any static host (GitHub Pages, Netlify, Cloudflare Pages…
 ```
 index.html, features.html
 css/style.css
-js/main.js
+js/main.js             page demos
+js/room3d.js           live WebGL2 reading room
 assets/fonts/          Cormorant Garamond, Inter (SIL OFL)
 assets/licenses/       font licences
 assets/img/screens/    screenshots from the app
-assets/img/room.svg    reading-room illustration
+assets/img/room.svg    reading-room drawing (shown while loading, and without WebGL2)
 assets/img/favicon.svg
 ```
 

@@ -520,9 +520,9 @@
 
   /* ---------------- reading room: time of day + weather over the room ---------------- */
   const room = $("#room-view");
-  if (room) {
+  const room2d = () => {
     const img = $("img", room); const fx = $("canvas", room); const g = fx.getContext("2d"); const label = $(".tod-label", room);
-    let weather = "Clear", tod = "Night", drops = [], flash = 0, raf;
+    let weather = ($("[data-wx][aria-pressed=true]", room.parentElement) || {}).dataset?.wx || "Clear", tod = ($("[data-tod][aria-pressed=true]", room.parentElement) || {}).dataset?.tod || "Night", drops = [], flash = 0, raf;
     const TOD = { Day: "brightness(1.18) saturate(1.05) hue-rotate(-6deg)", "Golden hour": "brightness(1.05) saturate(1.25) sepia(.25)", Night: "none" };
     const apply = () => {
       const wx = weather === "Clear" ? "" : weather === "Fog" ? " contrast(.85) brightness(.95)" : " saturate(.75) brightness(.88)";
@@ -545,7 +545,8 @@
     $$("[data-wx]", room.parentElement).forEach((b) => b.addEventListener("click", () => { weather = b.dataset.wx; $$("[data-wx]").forEach((x) => x.setAttribute("aria-pressed", x === b)); apply(); }));
     const vis = new IntersectionObserver(([e]) => { cancelAnimationFrame(raf); if (e.isIntersecting && !reduceMotion) loop(); });
     vis.observe(room); apply();
-  }
+  };
+  if (room) { if (room.dataset.live) room.addEventListener("room3d:fail", room2d, { once: true }); else room2d(); }
 
   /* ---------------- the secret room ---------------- */
   const door = $("#secret-door");
